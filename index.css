@@ -1,0 +1,20 @@
+.param-editor {
+  font-family: system-ui, sans-serif;
+  padding: 1rem;
+}
+.param-field {
+  margin-bottom: 0.75rem;
+}
+.param-field label {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+.param-name {
+  min-width: 120px;
+}
+.param-input {
+  padding: 0.35rem 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
